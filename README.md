@@ -1,24 +1,19 @@
 <div align="center">
 
-<!-- Neon Animated Typing Intro -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=34&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&multiline=true&repeat=true&width=950&height=120&lines=Hi+%F0%9F%91%8B+I'm+Chandan+Achary;Full-Stack+Web+Developer+in+Progress;I+Build+Modern%2C+Fast+%26+User-Friendly+Web+Apps" alt="Typing animation" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=34&duration=2500&pause=900&color=00F7FF&center=true&vCenter=true&repeat=true&width=980&lines=Hi+%F0%9F%91%8B+I'm+Matru!🧑‍💻;Full-Stack+Web+Developer+in+Progress;I+Build+Modern%2C+Fast+%26+User-Friendly+Websites" alt="Typing animation" />
 
-<br/>
-
-<!-- Animated wave -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00F7FF,50:6A5ACD,100:FF4D8D&section=header"/>
 
-<!-- Badges -->
 <p>
   <img src="https://komarev.com/ghpvc/?username=ChandanAchary&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
   <img src="https://img.shields.io/github/followers/ChandanAchary?style=for-the-badge&color=1DA1F2&label=Followers" />
   <img src="https://img.shields.io/github/stars/ChandanAchary?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&color=F4B400&label=Total%20Stars" />
 </p>
 
-<!-- Short brand statement -->
-<h3>🚀 Turning ideas into interactive web experiences</h3>
+<h3>🚀 Turning ideas into engaging web experiences</h3>
 
 </div>
+
 
 ---
 
